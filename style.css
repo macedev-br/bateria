@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Tons bem clarinhos */
+:root {
+    --pastel-pink: #fdeaf3;   /* rosa bem clarinho */
+    --pastel-yellow: #fff8d6; /* amarelo bem clarinho */
+    --text-soft: #6f6f6f;     /* cinza suave para não pesar */
+}
+
+body {
+    background: var(--pastel-pink);
+    color: var(--text-soft);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 2.3rem;
+    color: #8a7f8e; /* rosinha acinzentado, bem suave */
+}
+
+.sub {
+    margin-top: 5px;
+    color: #9c8fa1; /* tom leve */
+    font-size: 0.95rem;
+}
+
+.bloco {
+    background: var(--pastel-yellow);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05); /* sombra leve */
+    margin-bottom: 25px;
+    border: 1px solid rgba(255, 224, 170, 0.5); /* borda amarelinha clara */
+}
+
+h2 {
+    margin-bottom: 10px;
+    color: #a88da0; /* rosinha super suave */
+}
+
+ul {
+    margin-left: 20px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #8d8690;
+    font-size: 0.9rem;
+    background: var(--pastel-pink);
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 200, 230, 0.5); /* rosa clarinho */
+}
